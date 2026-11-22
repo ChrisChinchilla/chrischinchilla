@@ -19,7 +19,11 @@ I am active in many communities, such as Write the Docs, The Good Docs project, 
 ## My personal projects
 
 <!-- GITHUB-ACTIVITY:START -->
-*No recent activity*
+- **[vscode-pandoc](https://github.com/ChrisChinchilla/vscode-pandoc)**: [6587cd2](https://github.com/ChrisChinchilla/vscode-pandoc/commit/6587cd23b09ec7049360f98221f89a9c1df1210a) - Add blog post release workflow (November 20, 2026)
+- **[Openly](https://github.com/ChrisChinchilla/Openly)**: [583dc14](https://github.com/ChrisChinchilla/Openly/commit/583dc14ca7a6555af607eac109f666c91a9c3ea8) - Appl blog release action (November 20, 2026)
+- **[vale-vscode](https://github.com/ChrisChinchilla/vale-vscode)**: [4df9843](https://github.com/ChrisChinchilla/vale-vscode/commit/4df98436c16e25193346ba3907e9cf1df803b89a) - Merge branch 'main' of github.com:ChrisChinchilla/vale-vscode (November 20, 2026)
+- **[vale-vscode](https://github.com/ChrisChinchilla/vale-vscode)**: [6848aef](https://github.com/ChrisChinchilla/vale-vscode/commit/6848aefebf3c35567cca85143cd436ca0387f197) - Add blog release action (November 20, 2026)
+- **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [07d2252](https://github.com/ChrisChinchilla/Vale-MCP/commit/07d2252555c4127f758e0a6ce19f6757962d481f) - Add blog release action (November 20, 2026)
 <!-- GITHUB-ACTIVITY:END -->
 
 ## Support and connect with me
