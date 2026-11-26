@@ -9,21 +9,21 @@ I am active in many communities, such as Write the Docs, The Good Docs project, 
 ## Latest blog posts
 
 <!-- BLOG-POSTS:START -->
+- [Vale MCP 0.3.0: rule tools, a config resource and prompts](https://chrischinchilla.com/2026/vale-mcp-0-3-0/) - Wed, 25 Nov 2026 00:00:00 GMT
 - [Music for Your Podcast, Stream or Indie Game: A Practical Guide for Creators Who Are Not Composers](https://chrischinchilla.com/2026/aimusic-composer/) - Mon, 16 Nov 2026 00:00:00 GMT
 - [Close the lid on the source](https://chrischinchilla.com/newsletter/121126/) - Thu, 12 Nov 2026 15:00:00 GMT
 - [Trying Vivoo's at-home tests for general health trends](https://chrischinchilla.com/2026/vivoo-at-home-tests/) - Wed, 11 Nov 2026 09:00:00 GMT
 - [Videos and podcast episodes now live with their articles](https://chrischinchilla.com/2026/videos-and-podcasts-matched-to-articles/) - Fri, 06 Nov 2026 00:00:00 GMT
-- [Is AI Web Scraping Actually Ready for Real Projects?](https://chrischinchilla.com/2026/is-ai-web-scraping-ready-for-real-projects/) - Wed, 04 Nov 2026 00:00:00 GMT
 <!-- BLOG-POSTS:END -->
 
 ## My personal projects
 
 <!-- GITHUB-ACTIVITY:START -->
-- **[vscode-pandoc](https://github.com/ChrisChinchilla/vscode-pandoc)**: [6587cd2](https://github.com/ChrisChinchilla/vscode-pandoc/commit/6587cd23b09ec7049360f98221f89a9c1df1210a) - Add blog post release workflow (November 20, 2026)
-- **[Openly](https://github.com/ChrisChinchilla/Openly)**: [583dc14](https://github.com/ChrisChinchilla/Openly/commit/583dc14ca7a6555af607eac109f666c91a9c3ea8) - Appl blog release action (November 20, 2026)
-- **[vale-vscode](https://github.com/ChrisChinchilla/vale-vscode)**: [4df9843](https://github.com/ChrisChinchilla/vale-vscode/commit/4df98436c16e25193346ba3907e9cf1df803b89a) - Merge branch 'main' of github.com:ChrisChinchilla/vale-vscode (November 20, 2026)
-- **[vale-vscode](https://github.com/ChrisChinchilla/vale-vscode)**: [6848aef](https://github.com/ChrisChinchilla/vale-vscode/commit/6848aefebf3c35567cca85143cd436ca0387f197) - Add blog release action (November 20, 2026)
-- **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [07d2252](https://github.com/ChrisChinchilla/Vale-MCP/commit/07d2252555c4127f758e0a6ce19f6757962d481f) - Add blog release action (November 20, 2026)
+- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [b8bb814](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/b8bb8140a4d2f5f36733819e9974f336ca8dfb21) - Add back nvmrc (November 25, 2026)
+- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [5b86faa](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/5b86faa0bb09fc89c2aed4263e804d458502e9b6) - Merge branch 'main' of https://github.com/ChrisChinchilla/chrischinchilla.com (November 25, 2026)
+- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [9b74b50](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/9b74b50a2b15a3449cd923667c6b91a9d2ebb7c3) - Merge remote-tracking branch 'origin/main' (November 25, 2026)
+- **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: Released [v0.3.0](https://github.com/ChrisChinchilla/Vale-MCP/releases/tag/v0.3.0) (November 25, 2026)
+- **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [ba122cb](https://github.com/ChrisChinchilla/Vale-MCP/commit/ba122cb107235a79ee503a41f5dc0d22f63d2f7c) - Merge pull request #47 from ChrisChinchilla/release/0.3.0 (November 25, 2026)
 <!-- GITHUB-ACTIVITY:END -->
 
 ## Support and connect with me
