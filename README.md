@@ -19,9 +19,9 @@ I am active in many communities, such as Write the Docs, The Good Docs project, 
 ## My personal projects
 
 <!-- GITHUB-ACTIVITY:START -->
-- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [a7ea19d](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/a7ea19d0a3f8e137af0eec06623c13d4fd12a9ad) - New newsletter (November 27, 2026)
-- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [cf7c342](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/cf7c342771d1d29fbbd69aeb53d8b282db85aca9) - Add new events and change featured content (November 26, 2026)
-- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [33d5fcc](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/33d5fcc9ef10b58aa68ec6f418df2de04be66a1a) - Update node version info (November 26, 2026)
+- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [5dea1ca](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/5dea1caacda0c52038ccfd319823ae8c77dc69e1) - Update featured content rules (#192) (December 01, 2026)
+- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [d87fcb0](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/d87fcb0b2aced7c6c2fe1d89de7a4d73591c3b85) - Add new event (November 30, 2026)
+- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [cd734a7](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/cd734a7d709c3a0f87834a83c6c58c9da42c68d2) - Add newsletter tidy as a future task (November 30, 2026)
 - **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: Released [v0.3.0](https://github.com/ChrisChinchilla/Vale-MCP/releases/tag/v0.3.0) (November 25, 2026)
 - **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [ba122cb](https://github.com/ChrisChinchilla/Vale-MCP/commit/ba122cb107235a79ee503a41f5dc0d22f63d2f7c) - Merge pull request #47 from ChrisChinchilla/release/0.3.0 (November 25, 2026)
 <!-- GITHUB-ACTIVITY:END -->
