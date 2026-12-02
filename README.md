@@ -19,11 +19,11 @@ I am active in many communities, such as Write the Docs, The Good Docs project, 
 ## My personal projects
 
 <!-- GITHUB-ACTIVITY:START -->
-- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [5dea1ca](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/5dea1caacda0c52038ccfd319823ae8c77dc69e1) - Update featured content rules (#192) (December 01, 2026)
-- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [d87fcb0](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/d87fcb0b2aced7c6c2fe1d89de7a4d73591c3b85) - Add new event (November 30, 2026)
-- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [cd734a7](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/cd734a7d709c3a0f87834a83c6c58c9da42c68d2) - Add newsletter tidy as a future task (November 30, 2026)
-- **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: Released [v0.3.0](https://github.com/ChrisChinchilla/Vale-MCP/releases/tag/v0.3.0) (November 25, 2026)
-- **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [ba122cb](https://github.com/ChrisChinchilla/Vale-MCP/commit/ba122cb107235a79ee503a41f5dc0d22f63d2f7c) - Merge pull request #47 from ChrisChinchilla/release/0.3.0 (November 25, 2026)
+- **[obsidian-vale](https://github.com/ChrisChinchilla/obsidian-vale)**: Released [2.3.0](https://github.com/ChrisChinchilla/obsidian-vale/releases/tag/2.3.0) (December 01, 2026)
+- **[obsidian-vale](https://github.com/ChrisChinchilla/obsidian-vale)**: [1ba135b](https://github.com/ChrisChinchilla/obsidian-vale/commit/1ba135bdbbfba66d2bd677927c37b04a66147494) - 2.3.0 (December 01, 2026)
+- **[obsidian-vale](https://github.com/ChrisChinchilla/obsidian-vale)**: [590d20d](https://github.com/ChrisChinchilla/obsidian-vale/commit/590d20d815e3dfdd27322256dc9ad62ba0479759) - Pin TypeScript to 6.0.3 for typescript-eslint peer range (December 01, 2026)
+- **[obsidian-vale](https://github.com/ChrisChinchilla/obsidian-vale)**: [69bed29](https://github.com/ChrisChinchilla/obsidian-vale/commit/69bed2968affa61f925da8b5390902c12de74d77) - Dependency updates and updates from Vale (December 01, 2026)
+- **[vale-vscode](https://github.com/ChrisChinchilla/vale-vscode)**: Released [v1.6.0](https://github.com/ChrisChinchilla/vale-vscode/releases/tag/v1.6.0) (December 01, 2026)
 <!-- GITHUB-ACTIVITY:END -->
 
 ## Support and connect with me
