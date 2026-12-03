@@ -9,21 +9,21 @@ I am active in many communities, such as Write the Docs, The Good Docs project, 
 ## Latest blog posts
 
 <!-- BLOG-POSTS:START -->
+- [Vale MCP 0.3.1: more text formats and a TypeScript 7 build fix](https://chrischinchilla.com/2026/vale-mcp-0-3-1/) - Wed, 02 Dec 2026 00:00:00 GMT
+- [Obsidian Vale 2.3.0: dependency security updates](https://chrischinchilla.com/2026/obsidian-vale-2-3-0/) - Tue, 01 Dec 2026 00:00:00 GMT
+- [Vale VSCode 1.6.0: upstream release monitoring](https://chrischinchilla.com/2026/vale-vscode-1-6-0/) - Tue, 01 Dec 2026 00:00:00 GMT
 - [Reverse profiteering](https://chrischinchilla.com/newsletter/271126/) - Fri, 27 Nov 2026 15:00:00 GMT
 - [Vale MCP 0.3.0: rule tools, a config resource and prompts](https://chrischinchilla.com/2026/vale-mcp-0-3-0/) - Wed, 25 Nov 2026 00:00:00 GMT
-- [Music for Your Podcast, Stream or Indie Game: A Practical Guide for Creators Who Are Not Composers](https://chrischinchilla.com/2026/aimusic-composer/) - Mon, 16 Nov 2026 00:00:00 GMT
-- [Close the lid on the source](https://chrischinchilla.com/newsletter/121126/) - Thu, 12 Nov 2026 15:00:00 GMT
-- [Trying Vivoo's at-home tests for general health trends](https://chrischinchilla.com/2026/vivoo-at-home-tests/) - Wed, 11 Nov 2026 09:00:00 GMT
 <!-- BLOG-POSTS:END -->
 
 ## My personal projects
 
 <!-- GITHUB-ACTIVITY:START -->
+- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [27d7541](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/27d754183e2e4f5bf443865e875aef466b2a6356) - Fix broken podcast URL (December 03, 2026)
+- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [bf8d446](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/bf8d446d1a9a5b6d3ff7b01125972adb92110f19) - Draft post: Vale-MCP v0.3.1 (#194) (December 03, 2026)
+- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [e396d6d](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/e396d6db25df42d4af77ad5ce507be186b7fb0b3) - New podcast (December 03, 2026)
 - **[obsidian-vale](https://github.com/ChrisChinchilla/obsidian-vale)**: Released [2.3.0](https://github.com/ChrisChinchilla/obsidian-vale/releases/tag/2.3.0) (December 01, 2026)
 - **[obsidian-vale](https://github.com/ChrisChinchilla/obsidian-vale)**: [1ba135b](https://github.com/ChrisChinchilla/obsidian-vale/commit/1ba135bdbbfba66d2bd677927c37b04a66147494) - 2.3.0 (December 01, 2026)
-- **[obsidian-vale](https://github.com/ChrisChinchilla/obsidian-vale)**: [590d20d](https://github.com/ChrisChinchilla/obsidian-vale/commit/590d20d815e3dfdd27322256dc9ad62ba0479759) - Pin TypeScript to 6.0.3 for typescript-eslint peer range (December 01, 2026)
-- **[obsidian-vale](https://github.com/ChrisChinchilla/obsidian-vale)**: [69bed29](https://github.com/ChrisChinchilla/obsidian-vale/commit/69bed2968affa61f925da8b5390902c12de74d77) - Dependency updates and updates from Vale (December 01, 2026)
-- **[vale-vscode](https://github.com/ChrisChinchilla/vale-vscode)**: Released [v1.6.0](https://github.com/ChrisChinchilla/vale-vscode/releases/tag/v1.6.0) (December 01, 2026)
 <!-- GITHUB-ACTIVITY:END -->
 
 ## Support and connect with me
