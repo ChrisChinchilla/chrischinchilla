@@ -19,10 +19,10 @@ I am active in many communities, such as Write the Docs, The Good Docs project, 
 ## My personal projects
 
 <!-- GITHUB-ACTIVITY:START -->
+- **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [cc095f3](https://github.com/ChrisChinchilla/Vale-MCP/commit/cc095f3ead0233096a0fd49f9b0f6c6d3fc90ea1) - Marketplaces progress (December 06, 2026)
 - **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: Released [v0.4.0-rc.1](https://github.com/ChrisChinchilla/Vale-MCP/releases/tag/v0.4.0-rc.1) (December 05, 2026)
 - **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [167e8f0](https://github.com/ChrisChinchilla/Vale-MCP/commit/167e8f081bc322000945b4417b91c9945a128242) - Merge pull request #52 from ChrisChinchilla/prerelease/0.4.0-rc.1 (December 05, 2026)
 - **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [605f20c](https://github.com/ChrisChinchilla/Vale-MCP/commit/605f20c61ff2dabf37d9db58401e3ef33d28f350) - Prerelease 0.4.0-rc.1 (December 05, 2026)
-- **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [784e242](https://github.com/ChrisChinchilla/Vale-MCP/commit/784e242b435852ac9a97aef9f2c0b17efe05c483) - Merge pull request #51 from ChrisChinchilla/claude/peaceful-curie-va0y8a (December 05, 2026)
 - **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [27d7541](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/27d754183e2e4f5bf443865e875aef466b2a6356) - Fix broken podcast URL (December 03, 2026)
 <!-- GITHUB-ACTIVITY:END -->
 
