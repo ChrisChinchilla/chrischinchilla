@@ -19,11 +19,11 @@ I am active in many communities, such as Write the Docs, The Good Docs project, 
 ## My personal projects
 
 <!-- GITHUB-ACTIVITY:START -->
-- **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [cc095f3](https://github.com/ChrisChinchilla/Vale-MCP/commit/cc095f3ead0233096a0fd49f9b0f6c6d3fc90ea1) - Marketplaces progress (December 06, 2026)
+- **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [e0ba6e6](https://github.com/ChrisChinchilla/Vale-MCP/commit/e0ba6e6f4e77e692c64f963b1c4609515b3b7a81) - Marketplace status update (December 07, 2026)
+- **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: Released [v0.4.0](https://github.com/ChrisChinchilla/Vale-MCP/releases/tag/v0.4.0) (December 07, 2026)
+- **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [a0a3cc7](https://github.com/ChrisChinchilla/Vale-MCP/commit/a0a3cc7071de58b7967f6791a2514ea63afbf765) - Merge pull request #53 from ChrisChinchilla/release/0.4.0 (December 07, 2026)
+- **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [c1f18ef](https://github.com/ChrisChinchilla/Vale-MCP/commit/c1f18ef062df87fbcdfa9687c2a9a13e46433b65) - Create first production marketplace listing (December 07, 2026)
 - **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: Released [v0.4.0-rc.1](https://github.com/ChrisChinchilla/Vale-MCP/releases/tag/v0.4.0-rc.1) (December 05, 2026)
-- **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [167e8f0](https://github.com/ChrisChinchilla/Vale-MCP/commit/167e8f081bc322000945b4417b91c9945a128242) - Merge pull request #52 from ChrisChinchilla/prerelease/0.4.0-rc.1 (December 05, 2026)
-- **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [605f20c](https://github.com/ChrisChinchilla/Vale-MCP/commit/605f20c61ff2dabf37d9db58401e3ef33d28f350) - Prerelease 0.4.0-rc.1 (December 05, 2026)
-- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [27d7541](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/27d754183e2e4f5bf443865e875aef466b2a6356) - Fix broken podcast URL (December 03, 2026)
 <!-- GITHUB-ACTIVITY:END -->
 
 ## Support and connect with me
