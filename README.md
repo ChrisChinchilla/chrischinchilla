@@ -19,8 +19,8 @@ I am active in many communities, such as Write the Docs, The Good Docs project, 
 ## My personal projects
 
 <!-- GITHUB-ACTIVITY:START -->
+- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [c93562d](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/c93562dbb8b49cea81e562abc44afed7ad068a9d) - Allow for newsletter links to be removed post issue release and new archive content (#200) (December 11, 2026)
 - **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [08e1cdf](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/08e1cdf878117ec9973d0083e4fded212dfc6690) - Add new newsletter (#199) (December 10, 2026)
-- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [71596b6](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/71596b69d17d340dc77561af17e6342c726f8f15) - Update featured content and dependencies (December 09, 2026)
 - **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [e0ba6e6](https://github.com/ChrisChinchilla/Vale-MCP/commit/e0ba6e6f4e77e692c64f963b1c4609515b3b7a81) - Marketplace status update (December 07, 2026)
 - **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: Released [v0.4.0](https://github.com/ChrisChinchilla/Vale-MCP/releases/tag/v0.4.0) (December 07, 2026)
 - **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [a0a3cc7](https://github.com/ChrisChinchilla/Vale-MCP/commit/a0a3cc7071de58b7967f6791a2514ea63afbf765) - Merge pull request #53 from ChrisChinchilla/release/0.4.0 (December 07, 2026)
