@@ -19,10 +19,10 @@ I am active in many communities, such as Write the Docs, The Good Docs project, 
 ## My personal projects
 
 <!-- GITHUB-ACTIVITY:START -->
+- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [9b753ae](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/9b753ae94d6621ac740f11304d50829230c0aa44) - Update AI interfaces (#201) (December 13, 2026)
 - **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [0a59077](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/0a590777935b2fb753b88f2e3007b66873040b61) - Add new affiliate links (December 12, 2026)
 - **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [c7bc1e6](https://github.com/ChrisChinchilla/Vale-MCP/commit/c7bc1e6b981375fcbd507e82e6e0d9f7eb42679a) - Packaging updates for Claude plugin (December 11, 2026)
 - **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [0ffa6d1](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/0ffa6d1720c6cd7653bc7e048f7dae74b4be0a4b) - Add Parachute post (December 11, 2026)
-- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [c93562d](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/c93562dbb8b49cea81e562abc44afed7ad068a9d) - Allow for newsletter links to be removed post issue release and new archive content (#200) (December 11, 2026)
 - **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [e0ba6e6](https://github.com/ChrisChinchilla/Vale-MCP/commit/e0ba6e6f4e77e692c64f963b1c4609515b3b7a81) - Marketplace status update (December 07, 2026)
 <!-- GITHUB-ACTIVITY:END -->
 
