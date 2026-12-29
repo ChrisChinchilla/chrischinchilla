@@ -19,9 +19,9 @@ I am active in many communities, such as Write the Docs, The Good Docs project, 
 ## My personal projects
 
 <!-- GITHUB-ACTIVITY:START -->
+- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [e9901e8](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/e9901e883c2fb38c1864c43cb21792490dc541d5) - Merge branch 'main' of https://github.com/ChrisChinchilla/chrischinchilla.com (December 28, 2026)
+- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [8cb8879](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/8cb88794b4048acc6999df3a455024d21144968f) - Update Claude and git (December 28, 2026)
 - **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [a7757e8](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/a7757e835931439af4ffa83e84841e911fa5fce8) - Add Backdrop affiliate link and an affiliate-link skill (#207) (December 26, 2026)
-- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [b256025](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/b25602522f828dfe20b3bbf7fbc4d23da9980dde) - Update older podcasts with Q&A (December 23, 2026)
-- **[chrischinchilla.com](https://github.com/ChrisChinchilla/chrischinchilla.com)**: [7e0cef4](https://github.com/ChrisChinchilla/chrischinchilla.com/commit/7e0cef442d38b3ec0bea526fe9844230e4f129c0) - Add FOSDEM 2027 and change spelling for events (December 23, 2026)
 - **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: Released [v0.4.1](https://github.com/ChrisChinchilla/Vale-MCP/releases/tag/v0.4.1) (December 15, 2026)
 - **[Vale-MCP](https://github.com/ChrisChinchilla/Vale-MCP)**: [fe542e8](https://github.com/ChrisChinchilla/Vale-MCP/commit/fe542e81cb4d4745425ef4cda04d22458161f0e5) - Merge pull request #54 from ChrisChinchilla/chrischinch/deprecate (December 15, 2026)
 <!-- GITHUB-ACTIVITY:END -->
